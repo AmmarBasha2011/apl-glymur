@@ -2,7 +2,7 @@
   "name": "glymur",
   "package": "Glymur",
   "version": "1.0.0",
-  "title": "مكتبة glymur — مكتبة glymur للغة APL للغة APL",
+  "title": "مكتبة glymur للغة APL",
   "description": "مكتبة glymur للغة APL. كلمات عربية للغة APL تلف حزمة glymur.",
   "entry": "glymur_funcs.py",
   "license": "PSF-2.0",
